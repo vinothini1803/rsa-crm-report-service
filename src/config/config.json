@@ -1,0 +1,60 @@
+{
+  "apiGatewayService": {
+    "host": "http://localhost",
+    "version": "api/v1",
+    "port": "9200",
+    "app-id": "RAS-CRM-user",
+    "api-key": "",
+    "serviceAccess": {
+      "case": "case"
+    },
+    "endpoint": {
+      "case": {
+        "updateCase": "updateCase",
+        "getAspWorkStatus": "getAspWorkStatus",
+        "sendRequestToAsp": "/rsa/activityRequest",
+        "rejectActivity": "/asp/activity/reject"
+      }
+    }
+  },
+  "userService": {
+    "host": "http://localhost",
+    "version": "api/v1",
+    "port": "9201",
+    "app-id": "RAS-CRM-user",
+    "api-key": "",
+    "serviceAccess": {
+      "user": "user"
+    },
+    "endpoint": {}
+  },
+  "MasterService": {
+    "host": "http://localhost",
+    "version": "api/v1",
+    "port": "9202",
+    "app-id": "RAS-CRM-user",
+    "api-key": "",
+    "serviceAccess": {
+      "master": "master",
+      "dealers": "dealers",
+      "clients": "clients"
+    },
+    "endpoint": {}
+  },
+  "caseService": {
+    "host": "http://localhost",
+    "version": "api/v1",
+    "port": "9203",
+    "app-id": "RAS-CRM-user",
+    "api-key": "",
+    "serviceAccess": {
+      "case": "case"
+    },
+    "endpoint": {
+      "case": {
+        "updateCase": "updateCase",
+        "getAspWorkStatus": "getAspWorkStatus"
+      }
+    }
+  }
+}
